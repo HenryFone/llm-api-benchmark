@@ -1,0 +1,7 @@
+[
+  {"group":"demo-a", "http_status":200, "completed":true, "latency_s":1.5},
+  {"group":"demo-a", "http_status":200, "completed":false, "latency_s":0.2},
+  {"group":"demo-a", "http_status":502, "completed":false, "latency_s":0.1},
+  {"group":"demo-b", "http_status":200, "completed":true, "latency_s":0.8},
+  {"group":"demo-b", "http_status":200, "completed":true, "latency_s":1.2}
+]

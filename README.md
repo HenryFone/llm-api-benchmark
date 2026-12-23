@@ -93,6 +93,24 @@ python make_scorecard.py
 - 速度受上游共享额度、网络、时段影响，只代表测试时点的值。
 - 能力题区分度有限（多数强模型都是满分），要进一步区分需要更难的题，成本也会上升。
 
+## 离线统计示例 / Offline Aggregation Example (`offline/`)
+
+`offline/` 目录仅提供基于 Python 标准库的离线统计示例，**不代表整个仓库都可离线运行**。
+
+The `offline/` directory provides an offline statistics example using only the Python standard library; **this does not mean the entire repository is offline**.
+
+- `offline/synthetic.json`：包含 5 条合成请求，用于演示如何统计 HTTP 2xx 数量、确认完成数以及计时子集。
+  Contains 5 synthetic requests to demonstrate counting HTTP 2xx responses, confirmed completions, and the timed subset.
+- `offline/judgement-cases.synthetic.json`：包含 6 道附人工复核条件的合成题；统计程序不会自动执行这些题目。
+  Contains 6 synthetic cases with manual review criteria; the aggregation script does not execute them automatically.
+
+运行方式 / Run:
+
+```bash
+python offline/aggregate.py
+python offline/test_aggregate.py
+```
+
 ## License
 
 MIT
